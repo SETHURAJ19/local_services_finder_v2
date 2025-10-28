@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Services Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-top">
+      <h1>🔍 Local Services Finder</h1>
+      <div class="controls">
+        <button id="darkToggle" aria-pressed="false">🌙</button>
+        <button id="locateBtn">📍 Use my location</button>
+      </div>
+    </div>
+
+    <nav class="categories">
+      <button class="cat-btn" data-cat="all">All</button>
+      <button class="cat-btn" data-cat="hospital">Hospitals</button>
+      <button class="cat-btn" data-cat="pharmacy">Pharmacies</button>
+      <button class="cat-btn" data-cat="police">Police</button>
+      <button class="cat-btn" data-cat="ewaste">E-Waste</button>
+      <button class="cat-btn" data-cat="blood">Blood Banks</button>
+    </nav>
+
+    <input type="text" placeholder="Search services..." class="search-bar" />
+  </header>
+
+  <main>
+    <section class="card" data-category="hospital" data-lat="13.0827" data-lon="80.2707">
+      <h2>🏥 Rajiv Gandhi Govt Hospital</h2>
+      <p class="location"><strong>Location:</strong> Chennai, TN 600003</p>
+      <p><strong>Phone:</strong> 044-2530-5000</p>
+      <p><strong>Hours:</strong> Open 24/7</p>
+      <p class="distance" aria-live="polite"></p>
+    </section>
+
+    <section class="card" data-category="pharmacy" data-lat="12.9941" data-lon="80.2176">
+      <h2>💊 Apollo Pharmacy</h2>
+      <p class="location"><strong>Location:</strong> Velachery, Chennai</p>
+      <p><strong>Phone:</strong> 1800-22-22-22</p>
+      <p><strong>Hours:</strong> 9 AM – 10 PM</p>
+      <p class="distance" aria-live="polite"></p>
+    </section>
+
+    <section class="card" data-category="police" data-lat="13.0299" data-lon="80.2337">
+      <h2>🚓 Teynampet Police Station</h2>
+      <p class="location"><strong>Location:</strong> Teynampet, Chennai</p>
+      <p><strong>Phone:</strong> 044-2345-6789</p>
+      <p><strong>Hours:</strong> Open 24/7</p>
+      <p class="distance" aria-live="polite"></p>
+    </section>
+
+    <section class="card" data-category="ewaste" data-lat="13.0784" data-lon="80.2108">
+      <h2>♻ Green Earth E-Waste Drop</h2>
+      <p class="location"><strong>Location:</strong> Anna Nagar, Chennai</p>
+      <p><strong>Phone:</strong> 98400-12345</p>
+      <p><strong>Hours:</strong> 10 AM – 6 PM</p>
+      <p class="distance" aria-live="polite"></p>
+    </section>
+
+    <section class="card" data-category="blood" data-lat="13.0674" data-lon="80.2376">
+      <h2>🩸 Red Cross Blood Bank</h2>
+      <p class="location"><strong>Location:</strong> Mount Road, Chennai</p>
+      <p><strong>Phone:</strong> 044-2852-1234</p>
+      <p><strong>Hours:</strong> 8 AM – 8 PM</p>
+      <p class="distance" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <section class="emergency">
+    <h2>🚨 Emergency Helplines</h2>
+    <ul>
+      <li>Police: 100</li>
+      <li>Ambulance: 108</li>
+      <li>Fire: 101</li>
+      <li>Disaster Response: 1070</li>
+    </ul>
+  </section>
+
+  <section class="contact-form">
+    <h2>📬 Suggest a Service</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Service Suggestion..." rows="4" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Local Services Finder | Made with ❤ in Chennai</p>
+    <p><a href="#">Privacy Policy</a> | <a href="#">Contact Us</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
